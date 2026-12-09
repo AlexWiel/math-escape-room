@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142022">
+  <title>Turnhalle</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="spiel.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Turnhalle</h1>
+        <p>Untersuche die Gegenstände im Raum und finde die versteckten Mathe-Rätsel.</p>
+      </div>
+      <section class="progress" aria-label="Spielfortschritt">
+        <p id="progress-text" aria-live="polite">0 von 6 gelöst</p>
+        <progress id="progress" value="0" max="6" aria-label="Gelöste Rätsel"></progress>
+      </section>
+    </header>
+
+    <div class="room-actions">
+      <button id="room-hint" class="primary" type="button" aria-controls="room-hint-text">Hinweis</button>
+      <button id="restart" class="secondary" type="button" disabled>Neu starten</button>
+    </div>
+    <p id="room-hint-text" class="room-hint" role="status"></p>
+
+    <div class="room">
+      <img src="raum.webp" width="1536" height="1024" alt="Sonnige Schulturnhalle mit Sprossenwand, Basketballkorb, Sprungkasten, blauer Matte, Schwebebalken und drei orangefarbenen Hütchen.">
+      <button class="hotspot" type="button" data-puzzle="sprossenwand" aria-label="Sprossenwand untersuchen" style="--x:23%;--y:41%"></button>
+      <button class="hotspot" type="button" data-puzzle="basketballkorb" aria-label="Basketballkorb untersuchen" style="--x:74.5%;--y:30.5%"></button>
+      <button class="hotspot" type="button" data-puzzle="sprungkasten" aria-label="Sprungkasten untersuchen" style="--x:15%;--y:66%"></button>
+      <button class="hotspot" type="button" data-puzzle="schwebebalken" aria-label="Schwebebalken untersuchen" style="--x:70%;--y:54%"></button>
+      <button class="hotspot" type="button" data-puzzle="matte" aria-label="Turnmatte untersuchen" style="--x:45%;--y:83%"></button>
+      <button class="hotspot" type="button" data-puzzle="huetchen" aria-label="Hütchen untersuchen" style="--x:85.7%;--y:77%"></button>
+    </div>
+
+    <p id="complete" class="complete" role="status"></p>
+  </main>
+
+  <dialog id="puzzle" aria-labelledby="puzzle-title">
+    <div class="dialog-header">
+      <h2 id="puzzle-title"></h2>
+      <button id="close" class="close" type="button" aria-label="Rätsel schließen">×</button>
+    </div>
+    <p id="question"></p>
+    <form id="answer-form" novalidate>
+      <label for="answer">Deine Antwort</label>
+      <input id="answer" name="answer" type="text" autocomplete="off" spellcheck="false" aria-describedby="formats feedback" autofocus>
+      <small id="formats">Zum Beispiel −2,5 oder 3/4. Gib nur die Zahl ein.</small>
+      <button class="primary" type="submit">Antwort prüfen</button>
+    </form>
+    <p id="feedback" role="status"></p>
+    <details id="tip">
+      <summary>Tipp anzeigen</summary>
+      <p id="tip-text"></p>
+    </details>
+  </dialog>
+</body>
+</html>

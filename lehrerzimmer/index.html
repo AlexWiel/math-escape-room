@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#191c15">
   <title>Lehrerzimmer</title>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="spiel.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="spiel.js?v=4" defer></script>
 </head>
 <body>
   <main>
@@ -20,6 +20,12 @@
         <progress id="progress" value="0" max="10" aria-label="Gelöste Rätsel"></progress>
       </section>
     </header>
+
+    <div class="room-actions">
+      <button id="room-hint" class="primary" type="button" aria-controls="room-hint-text">Hinweis</button>
+      <button id="restart" class="secondary" type="button" disabled>Neu starten</button>
+    </div>
+    <p id="room-hint-text" class="room-hint" role="status"></p>
 
     <div class="room">
       <img src="raum.webp?v=3" width="1536" height="1024" alt="Sonniges Lehrerzimmer mit Blick in den Schulflur. Neben der Tür steht ein Kleiderständer mit zwei Jacken. Auf der Fensterbank stehen benutzte Tassen und Wassergläser, auf dem Tisch liegen Unterrichtsunterlagen.">
@@ -36,7 +42,6 @@
     </div>
 
     <p id="complete" class="complete" role="status"></p>
-    <footer><button id="restart" class="subtle" type="button" disabled>Neu starten</button></footer>
   </main>
 
   <dialog id="puzzle" aria-labelledby="puzzle-title">

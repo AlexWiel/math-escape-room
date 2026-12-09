@@ -100,8 +100,6 @@ function renderProgress() {
   hotspots.forEach(button => {
     const id = button.dataset.puzzle;
     const isSolved = solved.has(id);
-    button.classList.toggle('solved', isSolved);
-    button.firstElementChild.textContent = isSolved ? '✓' : '+';
     button.setAttribute('aria-label', `${puzzles[id].title} ${isSolved ? 'ansehen, bereits gelöst' : 'untersuchen'}`);
   });
 }

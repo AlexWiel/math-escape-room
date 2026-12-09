@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#191c15">
   <title>Lehrerzimmer</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="spiel.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="spiel.js?v=3" defer></script>
 </head>
 <body>
   <main>
     <header>
       <div>
         <h1>Lehrerzimmer</h1>
-        <p>Untersuche die markierten Gegenstände und löse die Mathe-Rätsel.</p>
+        <p>Untersuche die Gegenstände im Raum und finde die versteckten Mathe-Rätsel.</p>
       </div>
       <section class="progress" aria-label="Spielfortschritt">
         <p id="progress-text" aria-live="polite">0 von 10 gelöst</p>
@@ -23,16 +23,16 @@
 
     <div class="room">
       <img src="raum.webp?v=2" width="1536" height="1024" alt="Sonniges Lehrerzimmer mit Blick in den Schulflur. Auf dem Tisch liegen korrigierte Arbeitsblätter, ein Wochenplaner, ein Ordner und Kopien mit einem Taschenrechner.">
-      <button class="hotspot" type="button" data-puzzle="uhr" aria-label="Wanduhr untersuchen" style="--x:23.2%;--y:22%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="pinnwand" aria-label="Pinnwand untersuchen" style="--x:49%;--y:30%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="tasse" aria-label="Tasse untersuchen" style="--x:28.7%;--y:69%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="notizbuch" aria-label="Notizbuch untersuchen" style="--x:54.5%;--y:76%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="kaffeemaschine" aria-label="Kaffeemaschine untersuchen" style="--x:77%;--y:45%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="pflanze" aria-label="Zimmerpflanze untersuchen" style="--x:91.8%;--y:43%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="arbeitsblaetter" aria-label="Arbeitsblätter untersuchen" style="--x:25.5%;--y:81%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="wochenplaner" aria-label="Wochenplaner untersuchen" style="--x:41%;--y:67%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="ordner" aria-label="Ordner untersuchen" style="--x:69.5%;--y:67%"><span aria-hidden="true">+</span></button>
-      <button class="hotspot" type="button" data-puzzle="taschenrechner" aria-label="Taschenrechner untersuchen" style="--x:79%;--y:80.5%"><span aria-hidden="true">+</span></button>
+      <button class="hotspot" type="button" data-puzzle="uhr" aria-label="Wanduhr untersuchen" style="--x:23.2%;--y:22%"></button>
+      <button class="hotspot" type="button" data-puzzle="pinnwand" aria-label="Pinnwand untersuchen" style="--x:49%;--y:30%"></button>
+      <button class="hotspot" type="button" data-puzzle="tasse" aria-label="Tasse untersuchen" style="--x:28.7%;--y:69%"></button>
+      <button class="hotspot" type="button" data-puzzle="notizbuch" aria-label="Notizbuch untersuchen" style="--x:54.5%;--y:76%"></button>
+      <button class="hotspot" type="button" data-puzzle="kaffeemaschine" aria-label="Kaffeemaschine untersuchen" style="--x:77%;--y:45%"></button>
+      <button class="hotspot" type="button" data-puzzle="pflanze" aria-label="Zimmerpflanze untersuchen" style="--x:91.8%;--y:43%"></button>
+      <button class="hotspot" type="button" data-puzzle="arbeitsblaetter" aria-label="Arbeitsblätter untersuchen" style="--x:25.5%;--y:81%"></button>
+      <button class="hotspot" type="button" data-puzzle="wochenplaner" aria-label="Wochenplaner untersuchen" style="--x:41%;--y:67%"></button>
+      <button class="hotspot" type="button" data-puzzle="ordner" aria-label="Ordner untersuchen" style="--x:69.5%;--y:67%"></button>
+      <button class="hotspot" type="button" data-puzzle="taschenrechner" aria-label="Taschenrechner untersuchen" style="--x:79%;--y:80.5%"></button>
     </div>
 
     <p id="complete" class="complete" role="status"></p>
